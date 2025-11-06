@@ -18,6 +18,7 @@ va **responsive dizayn** kabi zamonaviy frontend elementlar qo‘llangan.
 - **JavaScript (ES6)** — asinxron animatsiyalar (Promise, async/await)  
 - **Responsive Design** — mobil, planshet va desktop ekranlarga moslashuvchan dizayn  
 
+
 ---
 
 ## ✨ Asosiy xususiyatlar
